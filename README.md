@@ -11,6 +11,7 @@
 - 🚀 I work with ERP and fiscal integrations, government APIs, intelligent document processing and AI-assisted workflows.
 - 🎓 Business Administration at Mackenzie Presbyterian University.
 - 🌎 Based in Brazil, Italian citizenship; Portuguese, English and Spanish.
+
 📊 GitHub Stats & Activity
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=guilhermeziggiatti&amp;theme=github-dark&amp;mode=dark" alt="Guilherme's GitHub Stats" width="49%" />
