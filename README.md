@@ -89,4 +89,3 @@ REST APIs · SOAP · XML · JSON · Webhooks · ETL · OCR · LLM Workflows · P
     <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Guilhermeziggiatti/Guilhermeziggiatti/output/github-contribution-grid-snake.svg" />
   </picture>
 </p><p align="center"><em>Building reliable systems that connect, automate, and scale.</em></p>
-<p align="center"><sub>Adapted from the <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">Creative Dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · <a href="https://www.gitskins.com/">GitSkins</a></sub></p>
