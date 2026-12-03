@@ -5,8 +5,6 @@
 </p><p align="center">
   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated programming banner" width="100%" />
 </p>📌 About Me
-<p align="center">
-  <img src="./assets/gifcapagithub.gif" alt="Original programming animation" width="260" />
 </p>- 💼 Tech Lead at Numeric, with approximately three years of professional software development experience.
 - 💡 I build reliable backend systems, enterprise integrations and automation for production environments.
 - ⚙️ My core stack includes C#, ASP.NET Core, Python, FastAPI, TypeScript, Node.js and Next.js.
