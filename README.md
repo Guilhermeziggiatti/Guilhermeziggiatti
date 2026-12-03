@@ -17,7 +17,7 @@
   <img src="https://www.gitskins.com/api/section/stats?username=guilhermeziggiatti&amp;theme=github-dark&amp;mode=dark" alt="Guilherme's GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=guilhermeziggiatti&amp;theme=nightowl&amp;hide_border=true&amp;cache_seconds=86400" alt="Guilherme's GitHub Streak" width="49%" />
 </p><p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=guilhermeziggiatti&amp;theme=github-dark&amp;mode=dark" alt="Top Languages" />
+  <img src="./assets/language-stack.svg" alt="Top Languages" />
 </p><p align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=guilhermeziggiatti&amp;theme=github-dark&amp;mode=dark" alt="GitHub contribution heatmap" width="100%" />
 </p>🛠️ Languages & Tools
