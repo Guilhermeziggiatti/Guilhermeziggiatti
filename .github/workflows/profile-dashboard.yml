@@ -2,6 +2,13 @@ name: Update Profile Dashboard
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-dashboard.yml'
+      - 'scripts/render-profile-dashboard.py'
+      - 'assets/profile-dashboard-background.png'
+      - 'assets/language-stack.svg'
   schedule:
     - cron: '24 11 * * *'
 
